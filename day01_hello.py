@@ -1,7 +1,7 @@
 name = "Umut"
 goal = "remote Python developer"
 city = "Samsun"
-age = "24"
+age = 24
 
 print("Hello, world!")
 print("My name is", name)
