@@ -13,15 +13,28 @@ else:
 # Task 2: Number check
 
 number = int(input("Please enter a number: "))
+
 if number > 0:
     print("The number is positive.")
 elif number < 0:
     print("The number is negative.")
-elif number == 0:
-    print("The number is zero")
+else:
+    print("The number is zero.")
 
+# Task 3: Login check
 
+correct_username = "admin"
+correct_password = "python123"
 
-
-
-
+while True:
+    username = input("Please enter your username: ")
+    password = input("Please enter your password: ")
+    
+    if username == correct_username and password == correct_password:
+        print("Login successful.")
+        break
+    else:
+        print("Invalid username or password. Please try again.\n")
+        
+    
+    
